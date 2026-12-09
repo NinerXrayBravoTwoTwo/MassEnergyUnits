@@ -455,7 +455,7 @@ units -f /usr/share/units/definitions.units -f ./massenergy.units 'foe' 'kg'
 | `castlebravo`, `shrimp`              | 15 Mt                                               |
 | `chicxulub`, `dinokill`              | K–Pg impact energy (~4.184×10²³ J)                  |
 | `solarluminosity`, `sunpower`        | Solar power (382.8 yotta W)                         |
-| `foe`, `bethe`                       | 10⁴⁴ J = 10⁵¹ erg (supernova energy unit)           |
+| `foe`, `bethe`                       | 10⁴⁴ J = 10⁵¹ erg; overrides stock `f`+`oe`         |
 | `nova`                               | Alias of `foe`; order-of-magnitude supernova        |
 | `everestmass`                        | Mass of Mt. Everest (approx.)                       |
 
@@ -476,6 +476,8 @@ Yields are common public figures; historical estimates have ranges. Device and c
 | 1 foe (`nova`)             | 1 × 10⁴⁴     | ~1.11 × 10³⁰ g      |
 
 One foe is exactly 10⁴⁴ J (10⁵¹ erg): about 1.11×10²⁷ kg, or about 5.6×10⁻⁴ solar masses. `nova` is that same scale.
+
+Stock GNU Units does not define a unit named `foe`. It parses those letters as femto-oersted (prefix `f` plus `oe`), about 8×10⁻¹⁴ A/m. That magnetic-field reading is essentially never used. This file defines `foe` as the energy unit on purpose, so `units foe` then reports 10⁴⁴ J. `f oe`, `fOe`, `femto oersted`, and `femtooersted` still mean femto-oersted. `units --check` prints no redefinition warning for `foe`.
 
 The nunits authors have since incorported these constants
 into the default "/units/definitions.units" data file. Several additional 'shots' are defined.

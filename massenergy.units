@@ -77,7 +77,9 @@ dinokill                chicxulub
 # universe significant - interstellar
 # foe: 10^44 J = 10^51 erg ("[ten to the] fifty-one ergs").
 # Supernova energy unit introduced by Gerald E. Brown, Stony Brook. Also called a bethe.
-foe                     1e44 J          # 10^51 erg
+# Intentionally overrides the stock parse of "foe" as femto-oersted (prefix f + oe).
+# f oe, fOe, femto oersted, and femtooersted still mean that magnetic-field unit.
+foe                     1e44 J          # 10^51 erg; overrides f+oe
 bethe                   foe
 nova                    foe             # order of magnitude
 blackholecollision      5.3e47 J        # GW150914 first measured. Total luminosity ~50 times the output of the entire universe for a moment
