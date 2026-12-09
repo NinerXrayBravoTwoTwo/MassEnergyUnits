@@ -75,7 +75,11 @@ chicxulub               4.184e23 J      # ~100 Tt TNT equivalent
 dinokill                chicxulub
 
 # universe significant - interstellar
-nova                    1e44 J          # order of magnitude
+# foe: 10^44 J = 10^51 erg ("[ten to the] fifty-one ergs").
+# Supernova energy unit introduced by Gerald E. Brown, Stony Brook. Also called a bethe.
+foe                     1e44 J          # 10^51 erg
+bethe                   foe
+nova                    foe             # order of magnitude
 blackholecollision      5.3e47 J        # GW150914 first measured. Total luminosity ~50 times the output of the entire universe for a moment
 sirisluminosity         9.5e27 W        # Sirius ~25 times the sun (identifier kept for compatibility)
 siriusluminosity        sirisluminosity
@@ -101,3 +105,4 @@ ESA     earthsolarabsorbed
 #   units -f /usr/share/units/definitions.units -f massenergy.units '1 g' 'kton'
 #   units -f /usr/share/units/definitions.units -f massenergy.units 'hiroshima' 'g'
 #   units -f /usr/share/units/definitions.units -f massenergy.units '1 g' 'J'
+#   units -f /usr/share/units/definitions.units -f massenergy.units 'foe' 'kg'

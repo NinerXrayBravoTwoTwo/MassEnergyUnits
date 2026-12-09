@@ -439,6 +439,7 @@ You want: mg
 units -f /usr/share/units/definitions.units -f ./massenergy.units '1 g' 'kton'
 units -f /usr/share/units/definitions.units -f ./massenergy.units 'castlebravo' 'g'
 units -f /usr/share/units/definitions.units -f ./massenergy.units '1 s' 'km'
+units -f /usr/share/units/definitions.units -f ./massenergy.units 'foe' 'kg'
 ```
 
 ### Built-in names
@@ -454,7 +455,8 @@ units -f /usr/share/units/definitions.units -f ./massenergy.units '1 s' 'km'
 | `castlebravo`, `shrimp`              | 15 Mt                                               |
 | `chicxulub`, `dinokill`              | K–Pg impact energy (~4.184×10²³ J)                  |
 | `solarluminosity`, `sunpower`        | Solar power (382.8 yotta W)                         |
-| `nova`                               | Order-of-magnitude supernova (~10⁴⁴ J)              |
+| `foe`, `bethe`                       | 10⁴⁴ J = 10⁵¹ erg (supernova energy unit)           |
+| `nova`                               | Alias of `foe`; order-of-magnitude supernova        |
 | `everestmass`                        | Mass of Mt. Everest (approx.)                       |
 
 Yields are common public figures; historical estimates have ranges. Device and convenience names alias the primary units so mass-energy stays consistent when `c = 1`.
@@ -471,6 +473,9 @@ Yields are common public figures; historical estimates have ranges. Device and c
 | Castle Bravo (15 Mt)       | ~6.3 × 10¹⁶  | ~700 g              |
 | Solar luminosity (per sec) | 3.828 × 10²⁶ | ~4.25 × 10⁹ g       |
 | Chicxulub impact           | 4.184 × 10²³ | ~4.65 × 10⁶ g       |
+| 1 foe (`nova`)             | 1 × 10⁴⁴     | ~1.11 × 10³⁰ g      |
+
+One foe is exactly 10⁴⁴ J (10⁵¹ erg): about 1.11×10²⁷ kg, or about 5.6×10⁻⁴ solar masses. `nova` is that same scale.
 
 The nunits authors have since incorported these constants
 into the default "/units/definitions.units" data file. Several additional 'shots' are defined.
