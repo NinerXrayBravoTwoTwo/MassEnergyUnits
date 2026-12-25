@@ -24,9 +24,9 @@ F = m a
 
 Acceleration expressed as:
 
-$$
+```math
 a = \frac{\Delta x}{(\Delta t)^2}
-$$
+```
 
 Under the identification:
 
