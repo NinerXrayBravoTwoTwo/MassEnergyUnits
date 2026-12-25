@@ -18,9 +18,9 @@ light travels in that second (299 792 458 m), we set  **c = 1**. In these units 
 
 Newton’s second law:
 
-$$
+```math
 F = m a
-$$
+```
 
 Acceleration expressed as:
 
