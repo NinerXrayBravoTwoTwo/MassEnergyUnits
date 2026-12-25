@@ -36,15 +36,11 @@ $$F = \frac{m}{\Delta x} \quad \Rightarrow \quad F \cdot \Delta x = m$$
 
 The left-hand side is mechanical work, which in these units is energy:
 
-$$
-E = W = m
-$$
+$$E = W = m$$
 
 Hence:
 
-$$
-E = m
-$$
+$$E = m$$
 
 The length term cancels, leaving mass and energy dimensionally identical. 
 This is the content of **E = mc^2** 
