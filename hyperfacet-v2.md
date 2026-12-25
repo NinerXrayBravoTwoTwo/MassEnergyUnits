@@ -21,8 +21,7 @@ With those two lines, **time becomes distance** and mass becomes energy.
 
 **E = mc²** turns energy into something you can actually touch, or carry.
 
-See 
-[force=ma Into Energy.md](from-fma-to-em.md)
+### See ["Force=Mass x Acceleration Into an Energy derivation"](from-fma-to-em.md)
 
 ---
 
