@@ -18,27 +18,21 @@ light travels in that second (299 792 458 m), we set  **c = 1**. In these units 
 
 Newton’s second law:
 
-$F = m*a$
+$$F = ma$$
 
 Acceleration expressed as:
 
-$a = \frac{\Delta x}{(\Delta t)^2}$
+$$a = \frac{\Delta x}{(\Delta t)^2}$$
 
 Under the identification:
 
-$$
-\Delta t \equiv \Delta x
-$$
+$$\Delta t \equiv \Delta x$$
 
-$$
-a = \frac{1}{\Delta x}
-$$
+$$a = \frac{1}{\Delta x}$$
 
 Therefore:
 
-$$
-F = \frac{m}{\Delta x} \quad \Rightarrow \quad F \cdot \Delta x = m
-$$
+$$F = \frac{m}{\Delta x} \quad \Rightarrow \quad F \cdot \Delta x = m$$
 
 The left-hand side is mechanical work, which in these units is energy:
 
