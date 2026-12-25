@@ -40,8 +40,8 @@ You want: Gtsarbomba
 
 | Doc / package                                                             | What it is                                                                                                                                                  |
 | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[force=ma Into Energy.md](from-fma-to-em.md)**                          | Energy IS Mass - Simple Algebra                                                                                                                             |
 | **[hyperfacet.md](hyperfacet.md)**                                        | Two-line core, project backstory, and “mind-blower” reframe of global energy as mass                                                                        |
-| **[force=ma Into Energy.md](from-fma-to-em.md)**                          | Derivation of the mass-energy equivalence from Newtonian mechanics                                                                                          |
 | **[Data center power](datacenter-power.md)**                              | Power plants + data centers, waste heat vs Earth solar absorption — usage examples with `units`                                                             |
 | **[Data center scaling](datacenter-power.md#scaling)**                    | Dynamic power, cooling, and electrical self-scaling when demand falls                                                                                       |
 | **[PUE & residual load](datacenter-power.md#pue)**                        | Why facility overhead still multiplies draw when IT load falls                                                                                              |
