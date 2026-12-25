@@ -18,15 +18,11 @@ light travels in that second (299 792 458 m), we set  **c = 1**. In these units 
 
 Newton’s second law:
 
-```math
-F = m a
-```
+$F = m*a$
 
 Acceleration expressed as:
 
-```math
-a = \frac{\Delta x}{(\Delta t)^2}
-```
+$a = \frac{\Delta x}{(\Delta t)^2}$
 
 Under the identification:
 
