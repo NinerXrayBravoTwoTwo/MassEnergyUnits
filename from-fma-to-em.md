@@ -106,25 +106,6 @@ Inside an Ares/Apollo-style capsule the external solar load (~1,400 W m⁻²) do
 
 ---
 
-## 6. Mid-Course Corrections and Solar Radiation Pressure
-
-- Solar radiation pressure on the spacecraft’s projected area produces measurable drift over multi-day or multi-month coasts.
-- Apollo modeled it as a continuous perturbation; mid-course burns cleaned up the accumulated effect.
-- Mars transits (6–9 months) typically plan several correction burns, the last often days before entry interface.
-- Jupiter missions (Juno, Galileo) required multiple deep-space maneuvers and trajectory-correction burns over years. Larger target size does not cancel the growth of uncertainty over multi-year coasts.
-
----
-
-## 7. Historical Side Threads
-
-- SCO Unix (1988–1998), Usenet nodes, USDA hops-system contracts.
-- Bedrock patent 5,893,120 (hash table with external chaining and on-the-fly expired-record removal) and its collision with the Linux IPv4 route cache.
-- RSA (Rivest–Shamir–Adleman, 1977/78): originally proposed for direct message encryption; in practice used for key exchange inside hybrid schemes (RSA/ECC + AES). Hybrid reduces the attack surface.
-- Bayh-Dole Act and the double-payment problem of federally funded research that is later patented.
-- Absence of a strong market incentive for secure voting systems.
-
----
-
 # Closing Note
 
 ### The algebraic cancellation that turns **F = ma into E = m** under **c = 1** is real.
